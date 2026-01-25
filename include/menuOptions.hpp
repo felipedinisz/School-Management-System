@@ -17,7 +17,7 @@ void inputGrade(Manager& m);
 void changeGrade(Student* s, const int whichGrade);
 char readClassChar(const std::string& validOptions);
 void calculateClassAverage(const Manager& m);
-
+bool readInt(int& value);
 
 
 #endif

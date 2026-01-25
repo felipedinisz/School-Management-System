@@ -1,7 +1,6 @@
 #include <iostream>
 #include "../include/manager.hpp"
 #include "../include/menuOptions.hpp"
-#include <limits>
 
 void printMenu() {
     std::cout << "\n========================================\n";
@@ -27,11 +26,9 @@ int main () {
         int option;
 
         printMenu();
-        if (!(std::cin >> option)) {
+        if (!readInt(option)) {
             std::cout << "Invalid input. Please enter a number.\n";
-            std::cin.clear();
-            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
-            continue;
+             continue;
         }
 
         switch (option) {
@@ -68,7 +65,7 @@ int main () {
                 enterToContinue();
                 break;
             case 9:
-                std::cout << "Shutdowning..." << std::endl;
+                std::cout << "Shutdowning down..." << std::endl;
                 return 0;
             default:
                 std::cout << "Please, choose a valid option." << std::endl;
